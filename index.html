@@ -5,164 +5,230 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Fatemeh Mahdavi Khah | Academic Website</title>
+<title>Fatemeh Mahdavi Khah | Clinical Psychology</title>
+<meta name="description" content="Academic website of Fatemeh Mahdavi Khah, with interests in clinical psychology, neuropsychology and psychophysiology.">
 
 <style>
 :root {
-    --navy: #172b46;
-    --cream: #f5f2eb;
-    --white: #ffffff;
-    --text: #343b46;
-    --muted: #777f8a;
-    --line: #e7e5df;
+  --navy: #1c304b;
+  --cream: #f5f3ed;
+  --text: #30343b;
+  --muted: #727983;
+  --line: #e7e5df;
+  --accent: #9b8465;
 }
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: var(--white);
-    color: var(--text);
-    line-height: 1.8;
+  background: #fff;
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+a {
+  color: var(--navy);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--accent);
+  text-decoration: underline;
 }
 
 header {
-    background: var(--navy);
-    color: white;
-    padding: 22px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  background: var(--navy);
+  color: white;
+  padding: 19px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
 }
 
 .logo {
-    font-family: Georgia, serif;
-    font-size: 20px;
-    letter-spacing: 1px;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  letter-spacing: 1px;
 }
 
 nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
 }
 
 nav a {
-    color: #e9edf3;
-    text-decoration: none;
-    font-size: 13px;
+  color: #f2f3f5;
+  font-size: 13px;
 }
 
 nav a:hover {
-    color: #d9c9a8;
+  color: #d9c9aa;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 0 45px;
 }
 
 .hero {
-    background: var(--cream);
-    padding: 105px 12%;
-    border-bottom: 1px solid var(--line);
+  background: var(--cream);
+  padding: 85px 0 75px;
+  border-bottom: 1px solid var(--line);
 }
 
 .eyebrow {
-    color: #9b8565;
-    font-size: 12px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 11px;
+  font-weight: 600;
 }
 
 h1 {
-    color: var(--navy);
-    font-family: Georgia, serif;
-    font-size: clamp(40px, 6vw, 65px);
-    font-weight: normal;
-    line-height: 1.2;
-    margin: 24px 0;
+  font-family: Georgia, serif;
+  font-weight: normal;
+  color: var(--navy);
+  font-size: clamp(42px, 6vw, 66px);
+  line-height: 1.15;
+  margin: 20px 0 14px;
 }
 
-.hero h2 {
-    font-size: 18px;
-    font-weight: normal;
-    color: #606a78;
+.position {
+  font-size: 17px;
+  color: #596477;
 }
 
-.hero p {
-    max-width: 650px;
-    margin-top: 25px;
-    color: #626873;
-    font-size: 15px;
+.hero-description {
+  max-width: 720px;
+  margin-top: 23px;
+  color: #626b77;
+  font-size: 15px;
 }
 
-main {
-    max-width: 1000px;
-    margin: auto;
-    padding: 0 35px;
+.quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 27px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.quick-links a {
+  border-bottom: 1px solid #b7aa96;
+  padding-bottom: 3px;
 }
 
 section {
-    padding: 75px 0;
-    border-bottom: 1px solid var(--line);
-    scroll-margin-top: 20px;
+  padding: 55px 0;
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 20px;
 }
 
-.section-number {
-    color: #a28b69;
-    font-size: 12px;
-    letter-spacing: 2px;
+h2 {
+  color: var(--navy);
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: normal;
+  margin-bottom: 19px;
 }
 
 h3 {
-    font-family: Georgia, serif;
-    color: var(--navy);
-    font-size: 32px;
-    font-weight: normal;
-    margin: 10px 0 22px;
+  color: var(--navy);
+  font-size: 17px;
+  font-weight: 600;
+  margin: 24px 0 5px;
 }
 
 section p {
-    max-width: 760px;
-    color: #69717d;
-    font-size: 15px;
+  max-width: 800px;
+  color: #606873;
+  margin-bottom: 13px;
+}
+
+.interest-list {
+  margin: 8px 0 0 20px;
+  color: #606873;
+}
+
+.interest-list li {
+  padding: 3px 0;
+}
+
+.item {
+  margin: 24px 0;
+}
+
+.item-title {
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.item-meta {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.item-description {
+  margin-top: 7px;
+}
+
+.empty-note {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 18px;
 }
 
 footer {
-    background: var(--navy);
-    color: #e5e8ed;
-    padding: 38px 12%;
-    font-size: 13px;
+  background: var(--navy);
+  color: #dfe4eb;
+  padding: 30px 7%;
+  text-align: center;
+  font-size: 12px;
 }
 
-footer a {
-    color: #e4d5b8;
-    text-decoration: none;
-}
+@media(max-width: 650px) {
+  header {
+    flex-direction: column;
+  }
 
-@media (max-width: 650px) {
-    header {
-        flex-direction: column;
-        gap: 15px;
-    }
+  nav {
+    justify-content: center;
+    gap: 13px;
+  }
 
-    nav {
-        justify-content: center;
-        gap: 12px;
-    }
+  .container {
+    padding: 0 24px;
+  }
 
-    .hero {
-        padding: 75px 8%;
-    }
+  .hero {
+    padding: 65px 0;
+  }
 
-    main {
-        padding: 0 25px;
-    }
-
-    section {
-        padding: 55px 0;
-    }
+  section {
+    padding: 42px 0;
+  }
 }
 </style>
 </head>
@@ -170,96 +236,134 @@ footer a {
 <body>
 
 <header>
-    <div class="logo">FMK.</div>
+  <div class="logo">FMK.</div>
 
-    <nav>
-        <a href="#about">About Me</a>
-        <a href="#research">Research Interests</a>
-        <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
+  <nav>
+    <a href="#about">About Me</a>
+    <a href="#research">Research Interests</a>
+    <a href="#publications">Publications</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
 
 <div class="hero">
-    <div class="eyebrow">Academic Portfolio</div>
+  <div class="container">
 
-    <h1>Fatemeh<br>Mahdavi Khah</h1>
+    <div class="eyebrow">Academic Website</div>
 
-    <h2>Clinical Psychology | Research Interests</h2>
+    <h1>Fatemeh Mahdavi Khah</h1>
 
-    <p>
-        Welcome to my academic website.
-        This is a space to introduce my academic background,
-        research interests, and ongoing journey in psychology.
+    <div class="position">
+      Clinical Psychology | Research Interests
+    </div>
+
+    <p class="hero-description">
+      Welcome to my academic website.
+      I am interested in clinical psychology,
+      neuropsychology, and the study of psychological
+      and physiological processes.
     </p>
+
+    <div class="quick-links">
+      <a href="#about">About Me</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+  </div>
 </div>
 
-<main>
+<main class="container">
 
-<section id="about">
-    <div class="section-number">01 / ABOUT</div>
-    <h3>About Me</h3>
+  <section id="about">
+    <h2>About Me</h2>
+
     <p>
-        I have an academic background in Clinical Psychology
-        and an interest in understanding human behavior,
-        psychological processes, and mental health.
-        This website presents my academic interests and
-        professional development.
+      My academic background is in Clinical Psychology.
+      I am interested in understanding human behavior,
+      psychological processes, and mental health through
+      scientific and research-based approaches.
     </p>
-</section>
 
-<section id="research">
-    <div class="section-number">02 / RESEARCH</div>
-    <h3>Research Interests</h3>
     <p>
-        Clinical Psychology<br>
-        Neuropsychology<br>
-        Neuroscience<br>
-        Psychophysiology<br>
-        Mind–Body Interactions
+      This website serves as an overview of my academic
+      interests, research activities, and professional
+      development.
     </p>
-</section>
+  </section>
 
-<section id="publications">
-    <div class="section-number">03 / PUBLICATIONS</div>
-    <h3>Publications</h3>
+  <section id="research">
+    <h2>Research Interests</h2>
+
     <p>
-        Academic publications and research papers
-        will be listed here as they become available.
+      My primary areas of interest include:
     </p>
-</section>
 
-<section id="projects">
-    <div class="section-number">04 / PROJECTS</div>
-    <h3>Projects</h3>
-    <p>
+    <ul class="interest-list">
+      <li>Clinical Psychology</li>
+      <li>Neuropsychology</li>
+      <li>Neuroscience</li>
+      <li>Psychophysiology</li>
+      <li>Mind–Body Interactions</li>
+    </ul>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+
+    <p class="empty-note">
+      Academic publications will be listed here.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="item">
+      <div class="item-title">
+        Academic and Research Projects
+      </div>
+
+      <p class="item-description">
         This section will feature research projects,
-        academic work, and other scientific activities.
-    </p>
-</section>
+        academic work, and ongoing scientific activities.
+      </p>
+    </div>
+  </section>
 
-<section id="contact">
-    <div class="section-number">05 / CONTACT</div>
-    <h3>Contact</h3>
+  <section id="contact">
+    <h2>Contact</h2>
+
     <p>
-        For academic inquiries and professional connections,
-        you can reach me through LinkedIn.
+      For academic inquiries, professional networking,
+      and research-related communication, please connect
+      with me through the following platforms.
     </p>
-    <p style="margin-top:18px;">
-        <a href="https://www.linkedin.com/"
-           style="color:#172b46;">
-           LinkedIn Profile
-        </a>
-    </p>
-</section>
+
+    <div class="contact-links">
+      <a href="https://www.linkedin.com/"
+         target="_blank" rel="noopener">
+        LinkedIn
+      </a>
+
+      <a href="https://orcid.org/"
+         target="_blank" rel="noopener">
+        ORCID
+      </a>
+
+      <a href="https://github.com/fatemehmahdavikhah"
+         target="_blank" rel="noopener">
+        GitHub
+      </a>
+    </div>
+  </section>
 
 </main>
 
 <footer>
-    <p>Fatemeh Mahdavi Khah</p>
-    <p>Academic Portfolio · 2026</p>
-    <p style="margin-top:10px;">© All rights reserved.</p>
+  Fatemeh Mahdavi Khah · Academic Website · 2026
 </footer>
 
 </body>
