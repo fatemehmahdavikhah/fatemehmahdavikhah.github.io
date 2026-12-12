@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fatemeh Mahdavi Khah | Academic Website</title>
+
+<style>
+:root {
+    --navy: #172b46;
+    --cream: #f5f2eb;
+    --white: #ffffff;
+    --text: #343b46;
+    --muted: #777f8a;
+    --line: #e7e5df;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--white);
+    color: var(--text);
+    line-height: 1.8;
+}
+
+header {
+    background: var(--navy);
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: #e9edf3;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: #d9c9a8;
+}
+
+.hero {
+    background: var(--cream);
+    padding: 105px 12%;
+    border-bottom: 1px solid var(--line);
+}
+
+.eyebrow {
+    color: #9b8565;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+h1 {
+    color: var(--navy);
+    font-family: Georgia, serif;
+    font-size: clamp(40px, 6vw, 65px);
+    font-weight: normal;
+    line-height: 1.2;
+    margin: 24px 0;
+}
+
+.hero h2 {
+    font-size: 18px;
+    font-weight: normal;
+    color: #606a78;
+}
+
+.hero p {
+    max-width: 650px;
+    margin-top: 25px;
+    color: #626873;
+    font-size: 15px;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 0 35px;
+}
+
+section {
+    padding: 75px 0;
+    border-bottom: 1px solid var(--line);
+    scroll-margin-top: 20px;
+}
+
+.section-number {
+    color: #a28b69;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+h3 {
+    font-family: Georgia, serif;
+    color: var(--navy);
+    font-size: 32px;
+    font-weight: normal;
+    margin: 10px 0 22px;
+}
+
+section p {
+    max-width: 760px;
+    color: #69717d;
+    font-size: 15px;
+}
+
+footer {
+    background: var(--navy);
+    color: #e5e8ed;
+    padding: 38px 12%;
+    font-size: 13px;
+}
+
+footer a {
+    color: #e4d5b8;
+    text-decoration: none;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 75px 8%;
+    }
+
+    main {
+        padding: 0 25px;
+    }
+
+    section {
+        padding: 55px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">FMK.</div>
+
+    <nav>
+        <a href="#about">About Me</a>
+        <a href="#research">Research Interests</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <div class="eyebrow">Academic Portfolio</div>
+
+    <h1>Fatemeh<br>Mahdavi Khah</h1>
+
+    <h2>Clinical Psychology | Research Interests</h2>
+
+    <p>
+        Welcome to my academic website.
+        This is a space to introduce my academic background,
+        research interests, and ongoing journey in psychology.
+    </p>
+</div>
+
+<main>
+
+<section id="about">
+    <div class="section-number">01 / ABOUT</div>
+    <h3>About Me</h3>
+    <p>
+        I have an academic background in Clinical Psychology
+        and an interest in understanding human behavior,
+        psychological processes, and mental health.
+        This website presents my academic interests and
+        professional development.
+    </p>
+</section>
+
+<section id="research">
+    <div class="section-number">02 / RESEARCH</div>
+    <h3>Research Interests</h3>
+    <p>
+        Clinical Psychology<br>
+        Neuropsychology<br>
+        Neuroscience<br>
+        Psychophysiology<br>
+        Mind–Body Interactions
+    </p>
+</section>
+
+<section id="publications">
+    <div class="section-number">03 / PUBLICATIONS</div>
+    <h3>Publications</h3>
+    <p>
+        Academic publications and research papers
+        will be listed here as they become available.
+    </p>
+</section>
+
+<section id="projects">
+    <div class="section-number">04 / PROJECTS</div>
+    <h3>Projects</h3>
+    <p>
+        This section will feature research projects,
+        academic work, and other scientific activities.
+    </p>
+</section>
+
+<section id="contact">
+    <div class="section-number">05 / CONTACT</div>
+    <h3>Contact</h3>
+    <p>
+        For academic inquiries and professional connections,
+        you can reach me through LinkedIn.
+    </p>
+    <p style="margin-top:18px;">
+        <a href="https://www.linkedin.com/"
+           style="color:#172b46;">
+           LinkedIn Profile
+        </a>
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <p>Fatemeh Mahdavi Khah</p>
+    <p>Academic Portfolio · 2026</p>
+    <p style="margin-top:10px;">© All rights reserved.</p>
+</footer>
+
+</body>
+</html>
