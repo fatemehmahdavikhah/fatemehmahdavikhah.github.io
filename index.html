@@ -8,14 +8,23 @@
 <title>Fatemeh Mahdavi Khah | Clinical Psychology</title>
 <meta name="description" content="Academic website of Fatemeh Mahdavi Khah, with interests in clinical psychology, neuropsychology and psychophysiology.">
 
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
 :root {
-  --navy: #1c304b;
-  --cream: #f5f3ed;
-  --text: #30343b;
-  --muted: #727983;
-  --line: #e7e5df;
-  --accent: #9b8465;
+  --navy: #343653;
+  --purple: #9a8cbd;
+  --lavender: #ded8ee;
+  --ice-blue: #c9ddec;
+  --pink: #e8cbd8;
+  --cream: #f8f7fa;
+  --text: #414451;
+  --muted: #858795;
+  --line: #e9e6ef;
+  --accent: #9182b5;
 }
 
 * {
@@ -31,19 +40,19 @@ html {
 body {
   background: #fff;
   color: var(--text);
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 15px;
-  line-height: 1.8;
+  font-family: 'Manrope', sans-serif;
+  font-size: 14px;
+  line-height: 1.85;
 }
 
 a {
   color: var(--navy);
   text-decoration: none;
+  transition: color .25s ease;
 }
 
 a:hover {
   color: var(--accent);
-  text-decoration: underline;
 }
 
 /* HEADER */
@@ -60,8 +69,8 @@ header {
 }
 
 .logo {
-  font-family: Georgia, serif;
-  font-size: 21px;
+  font-family: 'DM Serif Display', serif;
+  font-size: 23px;
   letter-spacing: 1px;
 }
 
@@ -72,12 +81,13 @@ nav {
 }
 
 nav a {
-  color: #f2f3f5;
-  font-size: 13px;
+  color: #f1eff7;
+  font-size: 12px;
+  font-weight: 500;
 }
 
 nav a:hover {
-  color: #d9c9aa;
+  color: var(--pink);
   text-decoration: none;
 }
 
@@ -97,7 +107,9 @@ nav a:hover {
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(ellipse at 50% 50%, #f0f1f7 0%, #faf9f5 65%);
+    radial-gradient(ellipse at 25% 45%, #eee8f6 0%, transparent 48%),
+    radial-gradient(ellipse at 75% 55%, #e4eff7 0%, transparent 50%),
+    #faf9fc;
   border-bottom: 1px solid var(--line);
 }
 
@@ -116,19 +128,19 @@ nav a:hover {
 }
 
 .line-blue {
-  stroke: #7898bd;
+  stroke: #91b4d1;
 }
 
 .line-violet {
-  stroke: #9a8bc4;
+  stroke: #a99acb;
 }
 
 .line-soft {
-  stroke: #b5c4d6;
+  stroke: #d3a9bf;
 }
 
 .motion-node {
-  fill: #6689b2;
+  fill: #91aaca;
   transform-box: fill-box;
   transform-origin: center;
   animation: pulse 3s ease-in-out infinite alternate;
@@ -139,19 +151,20 @@ nav a:hover {
 }
 
 .motion-orb {
-  fill: #9b91c6;
+  fill: #b6a5d4;
   opacity: .8;
 }
 
 .motion-caption {
   position: absolute;
   bottom: 13px;
-  left: 0;
-  right: 0;
+  left: 10px;
+  right: 10px;
   text-align: center;
-  color: #87909e;
-  font-size: 10px;
-  letter-spacing: 3px;
+  color: #77738f;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2px;
   text-transform: uppercase;
 }
 
@@ -184,12 +197,12 @@ nav a:hover {
   color: var(--accent);
   text-transform: uppercase;
   letter-spacing: 3px;
-  font-size: 11px;
-  font-weight: 600;
+  font-size: 10px;
+  font-weight: 700;
 }
 
 h1 {
-  font-family: Georgia, serif;
+  font-family: 'DM Serif Display', serif;
   font-weight: normal;
   color: var(--navy);
   font-size: clamp(42px, 6vw, 66px);
@@ -198,15 +211,15 @@ h1 {
 }
 
 .position {
-  font-size: 17px;
-  color: #596477;
+  font-size: 15px;
+  color: #74768c;
 }
 
 .hero-description {
   max-width: 720px;
   margin-top: 23px;
-  color: #626b77;
-  font-size: 15px;
+  color: #656875;
+  font-size: 14px;
 }
 
 .quick-links {
@@ -214,12 +227,12 @@ h1 {
   flex-wrap: wrap;
   gap: 22px;
   margin-top: 27px;
-  font-size: 13px;
-  font-weight: 600;
+  font-size: 12px;
+  font-weight: 700;
 }
 
 .quick-links a {
-  border-bottom: 1px solid #b7aa96;
+  border-bottom: 1px solid #c8bddb;
   padding-bottom: 3px;
 }
 
@@ -233,28 +246,28 @@ section {
 
 h2 {
   color: var(--navy);
-  font-family: Georgia, serif;
-  font-size: 28px;
+  font-family: 'DM Serif Display', serif;
+  font-size: 29px;
   font-weight: normal;
   margin-bottom: 19px;
 }
 
 h3 {
   color: var(--navy);
-  font-size: 17px;
-  font-weight: 600;
+  font-size: 16px;
+  font-weight: 700;
   margin: 24px 0 5px;
 }
 
 section p {
   max-width: 800px;
-  color: #606873;
+  color: #626571;
   margin-bottom: 13px;
 }
 
 .interest-list {
   margin: 8px 0 0 20px;
-  color: #606873;
+  color: #626571;
 }
 
 .interest-list li {
@@ -267,12 +280,12 @@ section p {
 
 .item-title {
   color: var(--navy);
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .item-meta {
   color: var(--muted);
-  font-size: 13px;
+  font-size: 12px;
 }
 
 .item-description {
@@ -291,16 +304,18 @@ section p {
   flex-wrap: wrap;
   gap: 25px;
   margin-top: 18px;
+  font-weight: 600;
+  font-size: 13px;
 }
 
 /* FOOTER */
 
 footer {
   background: var(--navy);
-  color: #dfe4eb;
+  color: #e5e3ee;
   padding: 30px 7%;
   text-align: center;
-  font-size: 12px;
+  font-size: 11px;
 }
 
 /* MOBILE */
@@ -330,6 +345,11 @@ footer {
   .motion-banner {
     height: 180px;
   }
+
+  .motion-caption {
+    font-size: 7px;
+    letter-spacing: 1.2px;
+  }
 }
 
 /* ACCESSIBILITY */
@@ -344,7 +364,6 @@ footer {
     animation: none;
   }
 }
-
 </style>
 </head>
 
@@ -374,8 +393,8 @@ footer {
 
   <defs>
     <radialGradient id="softGlow">
-      <stop offset="0%" stop-color="#879dc4" stop-opacity=".55"/>
-      <stop offset="100%" stop-color="#879dc4" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#a9b9d8" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#a9b9d8" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
@@ -422,7 +441,7 @@ footer {
 </svg>
 
 <div class="motion-caption">
-  MIND · CONNECTIONS · DYNAMICS
+  CLINICAL PSYCHOLOGY · NEUROPSYCHOLOGY · PSYCHOPHYSIOLOGY
 </div>
 
 </div>
