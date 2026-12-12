@@ -8,14 +8,13 @@
 <title>Fatemeh Mahdavi Khah | Clinical Psychology</title>
 <meta name="description" content="Academic website of Fatemeh Mahdavi Khah, with interests in clinical psychology, neuropsychology and psychophysiology.">
 
-<!-- Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --navy: #343653;
+  --navy: #5b5878;
   --purple: #9a8cbd;
   --lavender: #ded8ee;
   --ice-blue: #c9ddec;
@@ -55,42 +54,6 @@ a:hover {
   color: var(--accent);
 }
 
-/* HEADER */
-
-header {
-  background: var(--navy);
-  color: white;
-  padding: 19px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-}
-
-.logo {
-  font-family: 'DM Serif Display', serif;
-  font-size: 23px;
-  letter-spacing: 1px;
-}
-
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 24px;
-}
-
-nav a {
-  color: #f1eff7;
-  font-size: 12px;
-  font-weight: 500;
-}
-
-nav a:hover {
-  color: var(--pink);
-  text-decoration: none;
-}
-
 /* GENERAL LAYOUT */
 
 .container {
@@ -99,18 +62,18 @@ nav a:hover {
   padding: 0 45px;
 }
 
-/* THE MIND IN MOTION */
+/* ORIGINAL ANIMATED BANNER */
 
 .motion-banner {
   width: 100%;
-  height: 245px;
+  height: 285px;
   position: relative;
   overflow: hidden;
   background:
     radial-gradient(ellipse at 25% 45%, #eee8f6 0%, transparent 48%),
     radial-gradient(ellipse at 75% 55%, #e4eff7 0%, transparent 50%),
     #faf9fc;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 0;
 }
 
 .motion-banner svg {
@@ -311,8 +274,8 @@ section p {
 /* FOOTER */
 
 footer {
-  background: var(--navy);
-  color: #e5e3ee;
+  background: #f0edf7;
+  color: #66617f;
   padding: 30px 7%;
   text-align: center;
   font-size: 11px;
@@ -321,15 +284,6 @@ footer {
 /* MOBILE */
 
 @media(max-width: 650px) {
-  header {
-    flex-direction: column;
-  }
-
-  nav {
-    justify-content: center;
-    gap: 13px;
-  }
-
   .container {
     padding: 0 24px;
   }
@@ -343,7 +297,7 @@ footer {
   }
 
   .motion-banner {
-    height: 180px;
+    height: 210px;
   }
 
   .motion-caption {
@@ -369,21 +323,7 @@ footer {
 
 <body>
 
-<!-- HEADER -->
-
-<header>
-  <div class="logo">FMK.</div>
-
-  <nav>
-    <a href="#about">About Me</a>
-    <a href="#research">Research Interests</a>
-    <a href="#publications">Publications</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
-
-<!-- ANIMATED BANNER -->
+<!-- ORIGINAL ANIMATED BANNER -->
 
 <div class="motion-banner" aria-hidden="true">
 
